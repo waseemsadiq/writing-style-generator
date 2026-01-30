@@ -1,0 +1,20 @@
+{
+  "name": "writing-style-generator-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that fetches blog posts from WordPress and Joomla for writing style analysis",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": ["mcp", "wordpress", "joomla", "writing-style", "cloudflare-workers"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240117.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "turndown": "^7.1.2"
+  }
+}

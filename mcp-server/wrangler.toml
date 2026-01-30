@@ -1,0 +1,10 @@
+name = "writing-style-generator-mcp"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+ENVIRONMENT = "production"
+
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "54044243803b4a128d404b57aee24a6a"
